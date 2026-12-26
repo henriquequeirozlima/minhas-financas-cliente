@@ -1,0 +1,9 @@
+{
+  "client_id": "https://henriquequeirozlima.github.io/minhas-financas-cliente/cliente-2.json",
+  "client_name": "Minhas Financas 2 (uso local)",
+  "redirect_uris": ["http://127.0.0.1:3778/api/belvo/retorno"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "openid profile email offline_access",
+  "token_endpoint_auth_method": "none"
+}
